@@ -5,6 +5,3 @@
 [submodule "genstab"]
 	path = genstab
 	url = https://github.com/cran/genstab
-[submodule "minque"]
-	path = minque
-	url = https://github.com/cran/minque
